@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complementory Color</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Advance Color Picker</h1>
+
+        <input type="color" id="colorInput">
+        <p id="colorCode">#000000</p>
+        <button id="copyColorButton">Copy the color Code</button>
+        
+        <div class="Complementory-colors">
+            <h2>Complementory Colors</h2>
+            <div id="complementoryContainer">
+                <div class="box"></div>
+            </div>
+            <p id="compColorCode">#FFFFFF</p>
+            <button id="copyColorButton">Copy Complementory Color</button>
+
+        </div>
+
+        <button id="saveColorButton">Save Color To Favorate Color</button>
+        <div class="favorite">
+            <h2>Favorate Colors</h2>
+            <div id="favoriteContainer"></div>
+        </div>
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+.container {
+    margin: 5px 640px;
+    border: 1px solid;
+    width: 200px;
+    height: 650px;
+    border-radius: 20px;
+    padding: 10px 40px;
+    background-color: rgb(35, 35, 35)
+}
+
+body {
+    background-color: rgb(14, 14, 14);
+}
+
+h1 {
+    color: white
+}
+
+h2 {
+    color: white
+}
+
+.Complementory-colors {
+    height: 220px;
+
+}
+
+#complementoryContainer{
+    height: 50px;
+    display: flex;
+    margin: 10px;
+}
+
+#colorInput {
+    width: 50px;
+    height: 50px;
+    border: none
+
+}
+
+#colorCode {
+    color: rgb(61, 237, 61)
+}
+
+button {
+    background-color: green;
+    color: black;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* .favorite {
+    height: 12px;
+} */
+
+.box {
+    width: 40px;
+    height: 40px;
+    border: 5px solid white;
+    background-color: white;
+}
+
+#compColorCode {
+    color: rgb(61, 237, 61);
+}
